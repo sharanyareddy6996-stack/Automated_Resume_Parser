@@ -1,0 +1,13 @@
+Aarav Kumar
+Email: aarav.kumar@example.com
+Phone: +91 98765 43210
+
+EDUCATION
+B.Tech in Computer Science, ABC College, 2025
+
+SKILLS
+Python, Java, SQL, HTML, CSS, NLTK, pandas
+
+EXPERIENCE
+2 years of experience in Python development.
+Worked on data analysis and NLP projects.
